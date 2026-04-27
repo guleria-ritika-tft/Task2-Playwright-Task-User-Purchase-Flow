@@ -1,0 +1,14 @@
+{
+  "name": "httpserver",
+  "version": "1.0.0",
+  "main": "ch1_http_request.js",
+  "scripts": {
+    "start": "node --watch ch1_http_request.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/node": "^25.6.0 "
+  }
+}

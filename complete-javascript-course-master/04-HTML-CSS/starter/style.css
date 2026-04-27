@@ -1,0 +1,67 @@
+/* start selector: we can select all the elements on the page with this, it will be global selector */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: beige;
+  font-family: Arial;
+  font-size: 20px;
+  padding: 50px;
+}
+
+/* headers have their own font size, but we can change them like below */
+h1 {
+  font-size: 40px;
+  padding-bottom: 25px;
+}
+
+h4 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* How to select based on class: dot . is for class and whoever class is first, only changes will reflect there */
+.first {
+  color: brown;
+}
+
+/* How to sleect based on id */
+#your-name {
+  background-color: rgb(0, 213, 255);
+  border: 5px solid #6f6c6c;
+  width: 400px;
+  padding: 25px;
+}
+
+#course-image {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  width: 300px;
+  height: 300px;
+}
+
+/* to select all the paragraphs use p */
+p {
+  margin-bottom: 20px;
+}
+
+input,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* a for anchor */
+a {
+  background-color: yellow;
+}
+
+/* only h2 of your-name id will get changes not all h2 */
+#your-name h2 {
+  color: rgb(200, 127, 255);
+}

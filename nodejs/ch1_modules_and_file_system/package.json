@@ -1,0 +1,14 @@
+{
+  "name": "modules",
+  "version": "1.0.0",
+  "description": "learning modules",
+  "main": "modules.js",
+  "scripts": {
+    "start": "node --watching ch3_test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.6.0"
+  }
+}

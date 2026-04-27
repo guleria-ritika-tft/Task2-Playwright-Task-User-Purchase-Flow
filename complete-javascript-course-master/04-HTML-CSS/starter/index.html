@@ -1,0 +1,67 @@
+<html>
+  <head>
+    <!-- settins etc are written in it -->
+    <title>Learning HTML and CSS</title>
+  </head>
+
+  <body>
+    <h1>Javascript is fun</h1>
+    <p>
+      We can learn Javascript from MDN, online resources or from github.
+      Moreover, we can choose any course
+    </p>
+
+    <h6>Resources:</h6>
+    <p>Youtube, MDN, Online courses</p>
+  </body>
+</html>
+
+<!-- //DOCTYPE identifies that this document is of html type // using english
+language and this is more structured format -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- connecting CSS file to HTML file, we seprate PRESENATTION file tO the CONTENT file -->
+    <!-- <style>
+      body {
+        background-color: aqua;
+      }
+    </style> -->
+
+    <link href="style.css" rel="stylesheet" />
+
+    <title>Learning HTML and CSS</title>
+  </head>
+  <body>
+    <h1>Javascript is fun...</h1>
+    <p class="first">
+      We can learn Javascript from MDN, online resources or from
+      github.Moreover, we can choose any course
+    </p>
+
+    <h4>Resources:</h4>
+    <p class="second">
+      Youtube, MDN, Online courses. You can learn JS from this
+      <a
+        href="https://tft.udemy.com/course/the-complete-javascript-course/learn/lecture/22648389#announcements"
+        >udemy course</a
+      >.
+    </p>
+    <img
+      id="course-image"
+      src="https://getbutterfly.com/wp-content/uploads/2016/04/logo-js.jpg"
+    />
+
+    <!-- div is used to create box in html but now i am using form for my requirement -->
+     <!-- input and button are inline elements -->
+    <form id="your-name">
+      <h2>Your name here</h2>
+      <p class="first">Please fill this form :)</p>
+      <input type="text" placeholder="Your name" />
+      <button>OK!</button>
+    </form>
+  </body>
+</html>
