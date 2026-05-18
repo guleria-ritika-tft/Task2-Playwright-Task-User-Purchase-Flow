@@ -1,0 +1,2792 @@
+2026-05-18T12:25:35.576Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","appium:deviceName":"Pixel 6 API 34","appium:platformVersion":"14","appium:automationName":"UiAutomator2","appium:app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","appium:autoGrantPermissions":true,"appium:chromedriverAutodownload":true,"wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:25:35.583Z CLI info    Should start debug utility: undefined
+2026-05-18T12:25:35.661Z CLI info [testhub:module]   [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  Starting testhub from 50096:0
+2026-05-18T12:25:35.661Z CLI info   [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:25:35.664Z CLI info   [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:25:37.727Z CLI info [testhub:module]   [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  startBuild: response=ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk
+2026-05-18T12:25:37.729Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:25:37.961Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:25:37.963Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:25:37.964Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:25:40.625Z CLI info [sdk:service]  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:25:48.262Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:25:48.267Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:25:50.480Z CLI info [testhub:module]  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  stopBuild: ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk request={"finished_at":"2026-05-18T12:25:48.261Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:25:50.481Z CLI info  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:25:50.870Z CLI info [TEST REPORTING AND ANALYTICS:module]  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  Visit https://automation.browserstack.com/builds/ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:25:50.877Z CLI info [main]  [ifmqaizk8wtrelui50bb51utxzvwugqtd9ebpexk]  [4f3fc3b0-13fd-43ef-ab73-1871fc4b799f]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-05-18T12:26:48.840Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","appium:deviceName":"Pixel 6 API 34","appium:platformVersion":"14","appium:automationName":"UiAutomator2","appium:app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","appium:autoGrantPermissions":true,"appium:chromedriverAutodownload":true,"wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:26:48.845Z CLI info    Should start debug utility: undefined
+2026-05-18T12:26:48.908Z CLI info [testhub:module]   [079b3351-3c1d-49ec-9535-662897024cc9]  Starting testhub from 50408:0
+2026-05-18T12:26:48.909Z CLI info   [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:26:48.910Z CLI info   [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:26:49.239Z CLI info   [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:26:49.240Z CLI info   [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:26:49.241Z CLI info   [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:26:49.725Z CLI info [testhub:module]   [079b3351-3c1d-49ec-9535-662897024cc9]  startBuild: response=vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k
+2026-05-18T12:26:49.727Z CLI info  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:26:51.080Z CLI info [sdk:service]  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:26:58.515Z CLI info  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:26:58.519Z CLI info  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:26:59.387Z CLI info [testhub:module]  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  stopBuild: vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k request={"finished_at":"2026-05-18T12:26:58.514Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:26:59.389Z CLI info  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:26:59.766Z CLI info [TEST REPORTING AND ANALYTICS:module]  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  Visit https://automation.browserstack.com/builds/vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:26:59.771Z CLI info [main]  [vfckiqrj3mnvtaoxwfmvi4ixfmux5kcxjxj6x10k]  [079b3351-3c1d-49ec-9535-662897024cc9]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-05-18T12:28:07.211Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","automationName":"UiAutomator2","deviceName":"Google Pixel 7","osVersion":"13.0","projectName":"WDIO Appium Demo","buildName":"android build","sessionName":"first test","debug":true,"networkLogs":true,"wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:28:07.217Z CLI info    Should start debug utility: undefined
+2026-05-18T12:28:07.287Z CLI info [testhub:module]   [59af410a-7d2c-4a39-9061-f79d30caf51c]  Starting testhub from 50724:0
+2026-05-18T12:28:07.288Z CLI info   [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:28:07.289Z CLI info   [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:28:07.646Z CLI info   [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:28:07.648Z CLI info   [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:28:07.648Z CLI info   [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:28:09.320Z CLI info [testhub:module]   [59af410a-7d2c-4a39-9061-f79d30caf51c]  startBuild: response=yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n
+2026-05-18T12:28:09.323Z CLI info  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:28:10.864Z CLI info [sdk:service]  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:28:11.421Z CLI info  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:28:11.425Z CLI info  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:28:12.297Z CLI info [testhub:module]  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  stopBuild: yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n request={"finished_at":"2026-05-18T12:28:11.420Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:28:12.298Z CLI info  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:28:12.811Z CLI info [TEST REPORTING AND ANALYTICS:module]  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  Visit https://automation.browserstack.com/builds/yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:28:12.814Z CLI info [main]  [yugbvtz5uhtob7pupktwoohhm0aghpiup2vj057n]  [59af410a-7d2c-4a39-9061-f79d30caf51c]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-05-18T12:29:59.602Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","appium:deviceName":"Google Pixel 7","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","projectName":"WDIO Appium Demo","buildName":"android build","sessionName":"first test","debug":true,"networkLogs":true,"appiumVersion":"2.0.1","wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:29:59.608Z CLI info    Should start debug utility: undefined
+2026-05-18T12:29:59.676Z CLI info [testhub:module]   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Starting testhub from 51056:0
+2026-05-18T12:29:59.677Z CLI info   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:29:59.678Z CLI info   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:30:00.797Z CLI info   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:30:00.798Z CLI info   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:30:00.799Z CLI info   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:30:01.668Z CLI info [testhub:module]   [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  startBuild: response=cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s
+2026-05-18T12:30:01.670Z CLI info  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:30:03.204Z CLI info [sdk:service]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:30:25.798Z CLI info [testhub:request-queue-handler]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'f16e1e48-f427-480d-9926-3449d13cca82',
+    integrations: { browserstack: [Object] }
+  }
+} to 51056:0
+2026-05-18T12:30:25.800Z CLI info [testhub:request-queue-handler]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'f16e1e48-f427-480d-9926-3449d13cca82',
+    name: 'Access an Activity Directly',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '    // access activity\n' +
+        '    await driver.startActivity(\n' +
+        '      "io.appium.android.apis",\n' +
+        '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '    );\n' +
+        '    // pause 3s\n' +
+        '    await driver.pause(3000);\n' +
+        '\n' +
+        '    // assertion\n' +
+        `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+        '  }'
+    },
+    identifier: 'Access an Activity Directly',
+    scope: 'Android Native features Tests - Access an Activity Directly',
+    scopes: [ 'Android Native features Tests' ],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:30:25.784Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51056:0
+2026-05-18T12:30:27.684Z CLI info [testhub:request-queue-handler]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'f16e1e48-f427-480d-9926-3449d13cca82',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: 'd3d82e113c60f8c64a37f90751258960cbecdd50',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#2'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28171FDH200DTV',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#2'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28171FDH200DTV',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28171FDH200DTV',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28171FDH200DTV',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'f16e1e48-f427-480d-9926-3449d13cca82',
+      name: 'Access an Activity Directly',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '    // access activity\n' +
+          '    await driver.startActivity(\n' +
+          '      "io.appium.android.apis",\n' +
+          '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '    );\n' +
+          '    // pause 3s\n' +
+          '    await driver.pause(3000);\n' +
+          '\n' +
+          '    // assertion\n' +
+          `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+          '  }'
+      },
+      identifier: 'Access an Activity Directly',
+      scope: 'Android Native features Tests - Access an Activity Directly',
+      scopes: [ 'Android Native features Tests' ],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:30:25.784Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51056:0
+2026-05-18T12:30:27.685Z CLI info  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:30:39.597Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"f16e1e48-f427-480d-9926-3449d13cca82","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Android Native features Tests - Access an Activity Directly","test_name":"Access an Activity Directly","test_code":"async () => {\n    // access activity\n    await driver.startActivity(\n      \"io.appium.android.apis\",\n      \"io.appium.android.apis.app.AlertDialogSamples\",\n    );\n    // pause 3s\n    await driver.pause(3000);\n\n    // assertion\n    await expect($('//*[@text=\"App/Alert Dialogs\"]')).toExist();\n  }","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":"Android Native features Tests - Access an Activity Directly","test_scopes":["Android Native features Tests"],"test_started_at":"2026-05-18T12:30:25.784Z","automate_session_name":"Android Native features Tests - Access an Activity Directly","test_failure":[{"backtrace":["Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \"exist\"\nReceived: \"not exist\"","Error: Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \"exist\"\nReceived: \"not exist\"\n    at Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:14:55)"]}],"test_failure_reason":"Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \"exist\"\nReceived: \"not exist\"","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:30:39.595Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \u001b[32m\"exist\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mnot \u001b[27mexist\"\u001b[39m","test_deferred":true,"logs":[]}
+2026-05-18T12:30:39.598Z CLI info [testhub:request-queue-handler]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'f16e1e48-f427-480d-9926-3449d13cca82',
+    name: 'Access an Activity Directly',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '    // access activity\n' +
+        '    await driver.startActivity(\n' +
+        '      "io.appium.android.apis",\n' +
+        '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '    );\n' +
+        '    // pause 3s\n' +
+        '    await driver.pause(3000);\n' +
+        '\n' +
+        '    // assertion\n' +
+        `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+        '  }'
+    },
+    identifier: 'Access an Activity Directly',
+    scope: 'Android Native features Tests - Access an Activity Directly',
+    scopes: [ 'Android Native features Tests' ],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 13811,
+    started_at: '2026-05-18T12:30:25.784Z',
+    finished_at: '2026-05-18T12:30:39.595Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+      '\n' +
+      'Expected: "exist"\n' +
+      'Received: "not exist"',
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51056:0
+2026-05-18T12:30:39.687Z CLI info [testhub:request-queue-handler]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'f16e1e48-f427-480d-9926-3449d13cca82',
+      name: 'Access an Activity Directly',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '    // access activity\n' +
+          '    await driver.startActivity(\n' +
+          '      "io.appium.android.apis",\n' +
+          '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '    );\n' +
+          '    // pause 3s\n' +
+          '    await driver.pause(3000);\n' +
+          '\n' +
+          '    // assertion\n' +
+          `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+          '  }'
+      },
+      identifier: 'Access an Activity Directly',
+      scope: 'Android Native features Tests - Access an Activity Directly',
+      scopes: [ 'Android Native features Tests' ],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 13811,
+      started_at: '2026-05-18T12:30:25.784Z',
+      finished_at: '2026-05-18T12:30:39.595Z',
+      failure: [
+        {
+          backtrace: [
+            'Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+              '\n' +
+              'Expected: "exist"\n' +
+              'Received: "not exist"',
+            'Error: Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+              '\n' +
+              'Expected: "exist"\n' +
+              'Received: "not exist"\n' +
+              '    at Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:14:55)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: 'Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+        '\n' +
+        'Expected: "exist"\n' +
+        'Received: "not exist"',
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51056:0
+2026-05-18T12:30:39.688Z CLI info  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:30:43.960Z CLI info  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:30:43.965Z CLI info  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:30:44.819Z CLI info [testhub:module]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  stopBuild: cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s request={"finished_at":"2026-05-18T12:30:43.959Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:30:44.821Z CLI info  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:30:46.384Z CLI info [TEST REPORTING AND ANALYTICS:module]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Visit https://automation.browserstack.com/builds/cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:30:46.390Z CLI info [main]  [cq3fsrht9x6uqb0gv19keh2kceuegoqhkmhgwk0s]  [c9e3e068-1c01-4d4c-a4fa-8e5d23d68956]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-05-18T12:34:02.185Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","appium:deviceName":"Google Pixel 7","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","projectName":"WDIO Appium Demo","buildName":"android build","sessionName":"first test","debug":true,"networkLogs":true,"appiumVersion":"2.0.1","wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:34:02.191Z CLI info    Should start debug utility: undefined
+2026-05-18T12:34:02.250Z CLI info [testhub:module]   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Starting testhub from 51403:0
+2026-05-18T12:34:02.250Z CLI info   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:34:02.252Z CLI info   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:34:02.614Z CLI info   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:34:02.615Z CLI info   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:34:02.615Z CLI info   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:34:03.373Z CLI info [testhub:module]   [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  startBuild: response=xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn
+2026-05-18T12:34:03.375Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:34:04.967Z CLI info [sdk:service]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:34:23.507Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '2f2e351d-fc0d-48b6-a4b1-97511cdb9d35',
+    integrations: { browserstack: [Object] }
+  }
+} to 51403:0
+2026-05-18T12:34:23.509Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '2f2e351d-fc0d-48b6-a4b1-97511cdb9d35',
+    name: 'Alert and Dialog boxes',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  // access activity\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '  );\n' +
+        '\n' +
+        `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+        '\n' +
+        '  // click on first dialog\n' +
+        `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+        '  //   accept alert\n' +
+        '  await driver.acceptAlert();\n' +
+        '\n' +
+        '  // dismiss alert\n' +
+        '  //   await driver.dismissAlert();\n' +
+        '\n' +
+        '  //   get alert text\n' +
+        '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+        '\n' +
+        '  //click on OK button\n' +
+        `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+        '  //   assertion\n' +
+        `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+        '}'
+    },
+    identifier: 'Alert and Dialog boxes',
+    scope: ' - Alert and Dialog boxes',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:34:23.489Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:34:25.386Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '2f2e351d-fc0d-48b6-a4b1-97511cdb9d35',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: '5cf2c43dbc69fe19dc2bd81bcbdbecee77dff992',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#3'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28151FDH2003A7',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#3'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28151FDH2003A7',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28151FDH2003A7',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28151FDH2003A7',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '2f2e351d-fc0d-48b6-a4b1-97511cdb9d35',
+      name: 'Alert and Dialog boxes',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  // access activity\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '  );\n' +
+          '\n' +
+          `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+          '\n' +
+          '  // click on first dialog\n' +
+          `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+          '  //   accept alert\n' +
+          '  await driver.acceptAlert();\n' +
+          '\n' +
+          '  // dismiss alert\n' +
+          '  //   await driver.dismissAlert();\n' +
+          '\n' +
+          '  //   get alert text\n' +
+          '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+          '\n' +
+          '  //click on OK button\n' +
+          `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+          '  //   assertion\n' +
+          `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+          '}'
+      },
+      identifier: 'Alert and Dialog boxes',
+      scope: ' - Alert and Dialog boxes',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:34:23.489Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:34:25.387Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:34:35.144Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"2f2e351d-fc0d-48b6-a4b1-97511cdb9d35","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":" - Alert and Dialog boxes","test_name":"Alert and Dialog boxes","test_code":"async () => {\n  // access activity\n  await driver.startActivity(\n    \"io.appium.android.apis\",\n    \"io.appium.android.apis.app.AlertDialogSamples\",\n  );\n\n  //   await $('//*[resource-id = \"android:id/text1\"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n\n  // click on first dialog\n  await $('//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]').click();\n  //   accept alert\n  await driver.acceptAlert();\n\n  // dismiss alert\n  //   await driver.dismissAlert();\n\n  //   get alert text\n  //   console.log(\"Alert text: \", await driver.getAlertText());\n\n  //click on OK button\n  //   await $('//*[@resource-id=\"android:id/button1\"]').click();\n  //   assertion\n  await expect($('//*[@resource-id=\"android:id/alertTitle\"]')).not.toExist();\n}","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":" - Alert and Dialog boxes","test_scopes":[],"test_started_at":"2026-05-18T12:34:23.489Z","automate_session_name":" - Alert and Dialog boxes","test_failure":[{"backtrace":["Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found","Error: Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found\n    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:29:3)"]}],"test_failure_reason":"Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:34:35.140Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found","test_deferred":true,"logs":[]}
+2026-05-18T12:34:35.145Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '2f2e351d-fc0d-48b6-a4b1-97511cdb9d35',
+    name: 'Alert and Dialog boxes',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  // access activity\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '  );\n' +
+        '\n' +
+        `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+        '\n' +
+        '  // click on first dialog\n' +
+        `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+        '  //   accept alert\n' +
+        '  await driver.acceptAlert();\n' +
+        '\n' +
+        '  // dismiss alert\n' +
+        '  //   await driver.dismissAlert();\n' +
+        '\n' +
+        '  //   get alert text\n' +
+        '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+        '\n' +
+        '  //click on OK button\n' +
+        `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+        '  //   assertion\n' +
+        `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+        '}'
+    },
+    identifier: 'Alert and Dialog boxes',
+    scope: ' - Alert and Dialog boxes',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 11651,
+    started_at: '2026-05-18T12:34:23.489Z',
+    finished_at: '2026-05-18T12:34:35.140Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: `Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found`,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:34:35.387Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '2f2e351d-fc0d-48b6-a4b1-97511cdb9d35',
+      name: 'Alert and Dialog boxes',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  // access activity\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '  );\n' +
+          '\n' +
+          `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+          '\n' +
+          '  // click on first dialog\n' +
+          `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+          '  //   accept alert\n' +
+          '  await driver.acceptAlert();\n' +
+          '\n' +
+          '  // dismiss alert\n' +
+          '  //   await driver.dismissAlert();\n' +
+          '\n' +
+          '  //   get alert text\n' +
+          '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+          '\n' +
+          '  //click on OK button\n' +
+          `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+          '  //   assertion\n' +
+          `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+          '}'
+      },
+      identifier: 'Alert and Dialog boxes',
+      scope: ' - Alert and Dialog boxes',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 11651,
+      started_at: '2026-05-18T12:34:23.489Z',
+      finished_at: '2026-05-18T12:34:35.140Z',
+      failure: [
+        {
+          backtrace: [
+            `Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found`,
+            `Error: Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found\n` +
+              '    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:29:3)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: `Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found`,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:34:35.388Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:34:36.433Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'd99ed8b8-3b94-4b3e-b672-6e1a9ba03313',
+    integrations: { browserstack: [Object] }
+  }
+} to 51403:0
+2026-05-18T12:34:36.434Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'd99ed8b8-3b94-4b3e-b672-6e1a9ba03313',
+    name: 'vertical scrolling',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  await $("~App").click();\n' +
+        '  await $("~Activity").click();\n' +
+        '\n' +
+        '  //scroll the the end (niot stable if element gets moved somewhere like top)\n' +
+        '  //await $("android=new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(1,5)");\n' +
+        '\n' +
+        '  //Scroll Text into View\n' +
+        '  await $(\n' +
+        `    'android=new UiScrollable(new UiSelector().scrollable(true)).scrollTextIntoView("Secure Surfaces")',\n` +
+        '  ).click();\n' +
+        '\n' +
+        '  //   await $("~Secure Surfaces").click();\n' +
+        '\n' +
+        '  //   assertion\n' +
+        '  await expect($("~Secure Dialog")).toExist();\n' +
+        '}'
+    },
+    identifier: 'vertical scrolling',
+    scope: ' - vertical scrolling',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:34:36.425Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:34:37.390Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'd99ed8b8-3b94-4b3e-b672-6e1a9ba03313',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: '5cf2c43dbc69fe19dc2bd81bcbdbecee77dff992',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#3'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28151FDH2003A7',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#3'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28151FDH2003A7',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28151FDH2003A7',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28151FDH2003A7',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'd99ed8b8-3b94-4b3e-b672-6e1a9ba03313',
+      name: 'vertical scrolling',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  await $("~App").click();\n' +
+          '  await $("~Activity").click();\n' +
+          '\n' +
+          '  //scroll the the end (niot stable if element gets moved somewhere like top)\n' +
+          '  //await $("android=new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(1,5)");\n' +
+          '\n' +
+          '  //Scroll Text into View\n' +
+          '  await $(\n' +
+          `    'android=new UiScrollable(new UiSelector().scrollable(true)).scrollTextIntoView("Secure Surfaces")',\n` +
+          '  ).click();\n' +
+          '\n' +
+          '  //   await $("~Secure Surfaces").click();\n' +
+          '\n' +
+          '  //   assertion\n' +
+          '  await expect($("~Secure Dialog")).toExist();\n' +
+          '}'
+      },
+      identifier: 'vertical scrolling',
+      scope: ' - vertical scrolling',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:34:36.425Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:34:37.391Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:34:46.554Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"d99ed8b8-3b94-4b3e-b672-6e1a9ba03313","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":" - vertical scrolling","test_name":"vertical scrolling","test_code":"async () => {\n  await $(\"~App\").click();\n  await $(\"~Activity\").click();\n\n  //scroll the the end (niot stable if element gets moved somewhere like top)\n  //await $(\"android=new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(1,5)\");\n\n  //Scroll Text into View\n  await $(\n    'android=new UiScrollable(new UiSelector().scrollable(true)).scrollTextIntoView(\"Secure Surfaces\")',\n  ).click();\n\n  //   await $(\"~Secure Surfaces\").click();\n\n  //   assertion\n  await expect($(\"~Secure Dialog\")).toExist();\n}","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":" - vertical scrolling","test_scopes":[],"test_started_at":"2026-05-18T12:34:36.425Z","automate_session_name":" - vertical scrolling","test_failure":[{"backtrace":["Can't call click on element with selector \"~App\" because element wasn't found","Error: Can't call click on element with selector \"~App\" because element wasn't found\n    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:47:3)"]}],"test_failure_reason":"Can't call click on element with selector \"~App\" because element wasn't found","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:34:46.548Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Can't call click on element with selector \"~App\" because element wasn't found","test_deferred":true,"logs":[]}
+2026-05-18T12:34:46.555Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'd99ed8b8-3b94-4b3e-b672-6e1a9ba03313',
+    name: 'vertical scrolling',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  await $("~App").click();\n' +
+        '  await $("~Activity").click();\n' +
+        '\n' +
+        '  //scroll the the end (niot stable if element gets moved somewhere like top)\n' +
+        '  //await $("android=new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(1,5)");\n' +
+        '\n' +
+        '  //Scroll Text into View\n' +
+        '  await $(\n' +
+        `    'android=new UiScrollable(new UiSelector().scrollable(true)).scrollTextIntoView("Secure Surfaces")',\n` +
+        '  ).click();\n' +
+        '\n' +
+        '  //   await $("~Secure Surfaces").click();\n' +
+        '\n' +
+        '  //   assertion\n' +
+        '  await expect($("~Secure Dialog")).toExist();\n' +
+        '}'
+    },
+    identifier: 'vertical scrolling',
+    scope: ' - vertical scrolling',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 10123,
+    started_at: '2026-05-18T12:34:36.425Z',
+    finished_at: '2026-05-18T12:34:46.548Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: `Can't call click on element with selector "~App" because element wasn't found`,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:34:47.392Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'd99ed8b8-3b94-4b3e-b672-6e1a9ba03313',
+      name: 'vertical scrolling',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  await $("~App").click();\n' +
+          '  await $("~Activity").click();\n' +
+          '\n' +
+          '  //scroll the the end (niot stable if element gets moved somewhere like top)\n' +
+          '  //await $("android=new UiScrollable(new UiSelector().scrollable(true)).scrollToEnd(1,5)");\n' +
+          '\n' +
+          '  //Scroll Text into View\n' +
+          '  await $(\n' +
+          `    'android=new UiScrollable(new UiSelector().scrollable(true)).scrollTextIntoView("Secure Surfaces")',\n` +
+          '  ).click();\n' +
+          '\n' +
+          '  //   await $("~Secure Surfaces").click();\n' +
+          '\n' +
+          '  //   assertion\n' +
+          '  await expect($("~Secure Dialog")).toExist();\n' +
+          '}'
+      },
+      identifier: 'vertical scrolling',
+      scope: ' - vertical scrolling',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 10123,
+      started_at: '2026-05-18T12:34:36.425Z',
+      finished_at: '2026-05-18T12:34:46.548Z',
+      failure: [
+        {
+          backtrace: [
+            `Can't call click on element with selector "~App" because element wasn't found`,
+            `Error: Can't call click on element with selector "~App" because element wasn't found\n` +
+              '    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:47:3)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: `Can't call click on element with selector "~App" because element wasn't found`,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:34:47.393Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:34:47.566Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '20865986-eeaf-4bd5-aca5-515538152c7a',
+    integrations: { browserstack: [Object] }
+  }
+} to 51403:0
+2026-05-18T12:34:47.566Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '20865986-eeaf-4bd5-aca5-515538152c7a',
+    name: 'Horizontal scroll',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.view.Gallery1",\n' +
+        '  );\n' +
+        '  //horizontal scroll\n' +
+        '  await $(\n' +
+        '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+        '  );\n' +
+        '\n' +
+        '  await driver.pause(3000);\n' +
+        '}'
+    },
+    identifier: 'Horizontal scroll',
+    scope: ' - Horizontal scroll',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:34:47.560Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:34:49.393Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '20865986-eeaf-4bd5-aca5-515538152c7a',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: '5cf2c43dbc69fe19dc2bd81bcbdbecee77dff992',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#3'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28151FDH2003A7',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#3'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28151FDH2003A7',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28151FDH2003A7',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28151FDH2003A7',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '20865986-eeaf-4bd5-aca5-515538152c7a',
+      name: 'Horizontal scroll',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.view.Gallery1",\n' +
+          '  );\n' +
+          '  //horizontal scroll\n' +
+          '  await $(\n' +
+          '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+          '  );\n' +
+          '\n' +
+          '  await driver.pause(3000);\n' +
+          '}'
+      },
+      identifier: 'Horizontal scroll',
+      scope: ' - Horizontal scroll',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:34:47.560Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:34:49.393Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:35:01.882Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"20865986-eeaf-4bd5-aca5-515538152c7a","test_result":"passed","test_hook_last_started":"TestFrameworkState.TEST","test_id":" - Horizontal scroll","test_name":"Horizontal scroll","test_code":"async () => {\n  await driver.startActivity(\n    \"io.appium.android.apis\",\n    \"io.appium.android.apis.view.Gallery1\",\n  );\n  //horizontal scroll\n  await $(\n    \"android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()\",\n  );\n\n  await driver.pause(3000);\n}","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":" - Horizontal scroll","test_scopes":[],"test_started_at":"2026-05-18T12:34:47.560Z","automate_session_name":" - Horizontal scroll","test_failure":null,"test_failure_reason":null,"test_failure_type":null,"test_ended_at":"2026-05-18T12:35:01.876Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"passed","test_deferred":true,"logs":[]}
+2026-05-18T12:35:01.883Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '20865986-eeaf-4bd5-aca5-515538152c7a',
+    name: 'Horizontal scroll',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.view.Gallery1",\n' +
+        '  );\n' +
+        '  //horizontal scroll\n' +
+        '  await $(\n' +
+        '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+        '  );\n' +
+        '\n' +
+        '  await driver.pause(3000);\n' +
+        '}'
+    },
+    identifier: 'Horizontal scroll',
+    scope: ' - Horizontal scroll',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'passed',
+    duration_in_ms: 14316,
+    started_at: '2026-05-18T12:34:47.560Z',
+    finished_at: '2026-05-18T12:35:01.876Z',
+    failure: null,
+    failure_type: null,
+    failure_reason: null,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:35:01.895Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '47997f41-7951-4656-80b9-5e5b98a9406c',
+    integrations: { browserstack: [Object] }
+  }
+} to 51403:0
+2026-05-18T12:35:01.896Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '47997f41-7951-4656-80b9-5e5b98a9406c',
+    name: 'Working with date picker',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  // access the date picker\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.view.DateWidgets1",\n' +
+        '  );\n' +
+        '\n' +
+        '  // get current date\n' +
+        '  const date = await $(\n' +
+        `    '//*[@resource-id="io.appium.android.apis:id/dateDisplay"]',\n` +
+        '  );\n' +
+        '  const currentDate = await date.getText();\n' +
+        '\n' +
+        '  // click on change the date button\n' +
+        `  await $('//*[@resource-id="io.appium.android.apis:id/pickDate"]').click();\n` +
+        '\n' +
+        '  // scroll right to next month\n' +
+        '  await $(\n' +
+        '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+        '  );\n' +
+        '\n' +
+        '  // select the 10th date\n' +
+        `  await $('//*[@text="10"]').click();\n` +
+        '\n' +
+        '  // click on OK button\n' +
+        `  await $('//*[@text="OK"]').click();\n` +
+        '\n' +
+        '  // verify the updated date\n' +
+        '  await expect(await date.getText()).not.toEqual(currentDate);\n' +
+        '}'
+    },
+    identifier: 'Working with date picker',
+    scope: ' - Working with date picker',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:35:01.889Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:35:03.399Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '20865986-eeaf-4bd5-aca5-515538152c7a',
+      name: 'Horizontal scroll',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.view.Gallery1",\n' +
+          '  );\n' +
+          '  //horizontal scroll\n' +
+          '  await $(\n' +
+          '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+          '  );\n' +
+          '\n' +
+          '  await driver.pause(3000);\n' +
+          '}'
+      },
+      identifier: 'Horizontal scroll',
+      scope: ' - Horizontal scroll',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'passed',
+      duration_in_ms: 14316,
+      started_at: '2026-05-18T12:34:47.560Z',
+      finished_at: '2026-05-18T12:35:01.876Z',
+      failure: null,
+      failure_type: null,
+      failure_reason: null,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '47997f41-7951-4656-80b9-5e5b98a9406c',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: '5cf2c43dbc69fe19dc2bd81bcbdbecee77dff992',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#3'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28151FDH2003A7',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#3'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28151FDH2003A7',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28151FDH2003A7',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28151FDH2003A7',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '47997f41-7951-4656-80b9-5e5b98a9406c',
+      name: 'Working with date picker',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  // access the date picker\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.view.DateWidgets1",\n' +
+          '  );\n' +
+          '\n' +
+          '  // get current date\n' +
+          '  const date = await $(\n' +
+          `    '//*[@resource-id="io.appium.android.apis:id/dateDisplay"]',\n` +
+          '  );\n' +
+          '  const currentDate = await date.getText();\n' +
+          '\n' +
+          '  // click on change the date button\n' +
+          `  await $('//*[@resource-id="io.appium.android.apis:id/pickDate"]').click();\n` +
+          '\n' +
+          '  // scroll right to next month\n' +
+          '  await $(\n' +
+          '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+          '  );\n' +
+          '\n' +
+          '  // select the 10th date\n' +
+          `  await $('//*[@text="10"]').click();\n` +
+          '\n' +
+          '  // click on OK button\n' +
+          `  await $('//*[@text="OK"]').click();\n` +
+          '\n' +
+          '  // verify the updated date\n' +
+          '  await expect(await date.getText()).not.toEqual(currentDate);\n' +
+          '}'
+      },
+      identifier: 'Working with date picker',
+      scope: ' - Working with date picker',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:35:01.889Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:35:03.401Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:35:12.336Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"47997f41-7951-4656-80b9-5e5b98a9406c","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":" - Working with date picker","test_name":"Working with date picker","test_code":"async () => {\n  // access the date picker\n  await driver.startActivity(\n    \"io.appium.android.apis\",\n    \"io.appium.android.apis.view.DateWidgets1\",\n  );\n\n  // get current date\n  const date = await $(\n    '//*[@resource-id=\"io.appium.android.apis:id/dateDisplay\"]',\n  );\n  const currentDate = await date.getText();\n\n  // click on change the date button\n  await $('//*[@resource-id=\"io.appium.android.apis:id/pickDate\"]').click();\n\n  // scroll right to next month\n  await $(\n    \"android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()\",\n  );\n\n  // select the 10th date\n  await $('//*[@text=\"10\"]').click();\n\n  // click on OK button\n  await $('//*[@text=\"OK\"]').click();\n\n  // verify the updated date\n  await expect(await date.getText()).not.toEqual(currentDate);\n}","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":" - Working with date picker","test_scopes":[],"test_started_at":"2026-05-18T12:35:01.889Z","automate_session_name":" - Working with date picker","test_failure":[{"backtrace":["Can't call getText on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/dateDisplay\"]\" because element wasn't found","Error: Can't call getText on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/dateDisplay\"]\" because element wasn't found\n    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:90:23)"]}],"test_failure_reason":"Can't call getText on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/dateDisplay\"]\" because element wasn't found","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:35:12.326Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Can't call getText on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/dateDisplay\"]\" because element wasn't found","test_deferred":true,"logs":[]}
+2026-05-18T12:35:12.336Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '47997f41-7951-4656-80b9-5e5b98a9406c',
+    name: 'Working with date picker',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  // access the date picker\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.view.DateWidgets1",\n' +
+        '  );\n' +
+        '\n' +
+        '  // get current date\n' +
+        '  const date = await $(\n' +
+        `    '//*[@resource-id="io.appium.android.apis:id/dateDisplay"]',\n` +
+        '  );\n' +
+        '  const currentDate = await date.getText();\n' +
+        '\n' +
+        '  // click on change the date button\n' +
+        `  await $('//*[@resource-id="io.appium.android.apis:id/pickDate"]').click();\n` +
+        '\n' +
+        '  // scroll right to next month\n' +
+        '  await $(\n' +
+        '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+        '  );\n' +
+        '\n' +
+        '  // select the 10th date\n' +
+        `  await $('//*[@text="10"]').click();\n` +
+        '\n' +
+        '  // click on OK button\n' +
+        `  await $('//*[@text="OK"]').click();\n` +
+        '\n' +
+        '  // verify the updated date\n' +
+        '  await expect(await date.getText()).not.toEqual(currentDate);\n' +
+        '}'
+    },
+    identifier: 'Working with date picker',
+    scope: ' - Working with date picker',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 10437,
+    started_at: '2026-05-18T12:35:01.889Z',
+    finished_at: '2026-05-18T12:35:12.326Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: `Can't call getText on element with selector "//*[@resource-id="io.appium.android.apis:id/dateDisplay"]" because element wasn't found`,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:35:13.401Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '47997f41-7951-4656-80b9-5e5b98a9406c',
+      name: 'Working with date picker',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  // access the date picker\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.view.DateWidgets1",\n' +
+          '  );\n' +
+          '\n' +
+          '  // get current date\n' +
+          '  const date = await $(\n' +
+          `    '//*[@resource-id="io.appium.android.apis:id/dateDisplay"]',\n` +
+          '  );\n' +
+          '  const currentDate = await date.getText();\n' +
+          '\n' +
+          '  // click on change the date button\n' +
+          `  await $('//*[@resource-id="io.appium.android.apis:id/pickDate"]').click();\n` +
+          '\n' +
+          '  // scroll right to next month\n' +
+          '  await $(\n' +
+          '    "android=new UiScrollable(new UiSelector().scrollable(true)).setAsHorizontalList().scrollForward()",\n' +
+          '  );\n' +
+          '\n' +
+          '  // select the 10th date\n' +
+          `  await $('//*[@text="10"]').click();\n` +
+          '\n' +
+          '  // click on OK button\n' +
+          `  await $('//*[@text="OK"]').click();\n` +
+          '\n' +
+          '  // verify the updated date\n' +
+          '  await expect(await date.getText()).not.toEqual(currentDate);\n' +
+          '}'
+      },
+      identifier: 'Working with date picker',
+      scope: ' - Working with date picker',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 10437,
+      started_at: '2026-05-18T12:35:01.889Z',
+      finished_at: '2026-05-18T12:35:12.326Z',
+      failure: [
+        {
+          backtrace: [
+            `Can't call getText on element with selector "//*[@resource-id="io.appium.android.apis:id/dateDisplay"]" because element wasn't found`,
+            `Error: Can't call getText on element with selector "//*[@resource-id="io.appium.android.apis:id/dateDisplay"]" because element wasn't found\n` +
+              '    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:90:23)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: `Can't call getText on element with selector "//*[@resource-id="io.appium.android.apis:id/dateDisplay"]" because element wasn't found`,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:35:13.401Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:35:13.405Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '0134240f-61c1-4f7a-b153-89d3fea015ee',
+    integrations: { browserstack: [Object] }
+  }
+} to 51403:0
+2026-05-18T12:35:13.405Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '0134240f-61c1-4f7a-b153-89d3fea015ee',
+    name: 'Access an Activity Directly',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '    // access activity\n' +
+        '    await driver.startActivity(\n' +
+        '      "io.appium.android.apis",\n' +
+        '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '    );\n' +
+        '    // pause 3s\n' +
+        '    await driver.pause(3000);\n' +
+        '\n' +
+        '    // assertion\n' +
+        `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+        '  }'
+    },
+    identifier: 'Access an Activity Directly',
+    scope: 'Android Native features Tests - Access an Activity Directly',
+    scopes: [ 'Android Native features Tests' ],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:35:13.386Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:35:15.403Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '0134240f-61c1-4f7a-b153-89d3fea015ee',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: '5cf2c43dbc69fe19dc2bd81bcbdbecee77dff992',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#3'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28151FDH2003A7',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#3'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28151FDH2003A7',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28151FDH2003A7',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28151FDH2003A7',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '0134240f-61c1-4f7a-b153-89d3fea015ee',
+      name: 'Access an Activity Directly',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '    // access activity\n' +
+          '    await driver.startActivity(\n' +
+          '      "io.appium.android.apis",\n' +
+          '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '    );\n' +
+          '    // pause 3s\n' +
+          '    await driver.pause(3000);\n' +
+          '\n' +
+          '    // assertion\n' +
+          `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+          '  }'
+      },
+      identifier: 'Access an Activity Directly',
+      scope: 'Android Native features Tests - Access an Activity Directly',
+      scopes: [ 'Android Native features Tests' ],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:35:13.386Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:35:15.404Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:35:26.785Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"0134240f-61c1-4f7a-b153-89d3fea015ee","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Android Native features Tests - Access an Activity Directly","test_name":"Access an Activity Directly","test_code":"async () => {\n    // access activity\n    await driver.startActivity(\n      \"io.appium.android.apis\",\n      \"io.appium.android.apis.app.AlertDialogSamples\",\n    );\n    // pause 3s\n    await driver.pause(3000);\n\n    // assertion\n    await expect($('//*[@text=\"App/Alert Dialogs\"]')).toExist();\n  }","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":"Android Native features Tests - Access an Activity Directly","test_scopes":["Android Native features Tests"],"test_started_at":"2026-05-18T12:35:13.386Z","automate_session_name":"Android Native features Tests - Access an Activity Directly","test_failure":[{"backtrace":["Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \"exist\"\nReceived: \"not exist\"","Error: Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \"exist\"\nReceived: \"not exist\"\n    at Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:14:55)"]}],"test_failure_reason":"Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \"exist\"\nReceived: \"not exist\"","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:35:26.780Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Expect $(`//*[@text=\"App/Alert Dialogs\"]`) to exist\n\nExpected: \u001b[32m\"exist\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mnot \u001b[27mexist\"\u001b[39m","test_deferred":true,"logs":[]}
+2026-05-18T12:35:26.786Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '0134240f-61c1-4f7a-b153-89d3fea015ee',
+    name: 'Access an Activity Directly',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '    // access activity\n' +
+        '    await driver.startActivity(\n' +
+        '      "io.appium.android.apis",\n' +
+        '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '    );\n' +
+        '    // pause 3s\n' +
+        '    await driver.pause(3000);\n' +
+        '\n' +
+        '    // assertion\n' +
+        `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+        '  }'
+    },
+    identifier: 'Access an Activity Directly',
+    scope: 'Android Native features Tests - Access an Activity Directly',
+    scopes: [ 'Android Native features Tests' ],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 13394,
+    started_at: '2026-05-18T12:35:13.386Z',
+    finished_at: '2026-05-18T12:35:26.780Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+      '\n' +
+      'Expected: "exist"\n' +
+      'Received: "not exist"',
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51403:0
+2026-05-18T12:35:27.406Z CLI info [testhub:request-queue-handler]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '0134240f-61c1-4f7a-b153-89d3fea015ee',
+      name: 'Access an Activity Directly',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '    // access activity\n' +
+          '    await driver.startActivity(\n' +
+          '      "io.appium.android.apis",\n' +
+          '      "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '    );\n' +
+          '    // pause 3s\n' +
+          '    await driver.pause(3000);\n' +
+          '\n' +
+          '    // assertion\n' +
+          `    await expect($('//*[@text="App/Alert Dialogs"]')).toExist();\n` +
+          '  }'
+      },
+      identifier: 'Access an Activity Directly',
+      scope: 'Android Native features Tests - Access an Activity Directly',
+      scopes: [ 'Android Native features Tests' ],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 13394,
+      started_at: '2026-05-18T12:35:13.386Z',
+      finished_at: '2026-05-18T12:35:26.780Z',
+      failure: [
+        {
+          backtrace: [
+            'Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+              '\n' +
+              'Expected: "exist"\n' +
+              'Received: "not exist"',
+            'Error: Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+              '\n' +
+              'Expected: "exist"\n' +
+              'Received: "not exist"\n' +
+              '    at Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:14:55)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: 'Expect $(`//*[@text="App/Alert Dialogs"]`) to exist\n' +
+        '\n' +
+        'Expected: "exist"\n' +
+        'Received: "not exist"',
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51403:0
+2026-05-18T12:35:27.408Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:35:30.566Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:35:30.569Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:35:31.457Z CLI info [testhub:module]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  stopBuild: xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn request={"finished_at":"2026-05-18T12:35:30.565Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:35:31.458Z CLI info  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:35:32.377Z CLI info [TEST REPORTING AND ANALYTICS:module]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Visit https://automation.browserstack.com/builds/xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:35:32.386Z CLI info [main]  [xgjr7jdypktucrxo8l7nm6ln1hgviumdg7dd2mkn]  [3a865fae-fc91-49b4-a6b1-cc721f5ba0bd]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-05-18T12:35:55.702Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","appium:deviceName":"Google Pixel 7","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","projectName":"WDIO Appium Demo","buildName":"android build","sessionName":"first test","debug":true,"networkLogs":true,"appiumVersion":"2.0.1","wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:35:55.709Z CLI info    Should start debug utility: undefined
+2026-05-18T12:35:55.784Z CLI info [testhub:module]   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Starting testhub from 51762:0
+2026-05-18T12:35:55.784Z CLI info   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:35:55.786Z CLI info   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:35:56.296Z CLI info   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:35:56.296Z CLI info   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:35:56.297Z CLI info   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:35:56.832Z CLI info [testhub:module]   [a49724f3-a2ee-40d2-845a-d2263948a1eb]  startBuild: response=zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd
+2026-05-18T12:35:56.834Z CLI info  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:35:58.110Z CLI info [sdk:service]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:36:19.750Z CLI info [testhub:request-queue-handler]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: '11f908dc-a205-4ce0-98c1-158fe7264bba',
+    integrations: { browserstack: [Object] }
+  }
+} to 51762:0
+2026-05-18T12:36:19.752Z CLI info [testhub:request-queue-handler]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '11f908dc-a205-4ce0-98c1-158fe7264bba',
+    name: 'Alert and Dialog boxes',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  // access activity\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '  );\n' +
+        '\n' +
+        `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+        '\n' +
+        '  // click on first dialog\n' +
+        `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+        '  //   accept alert\n' +
+        '  await driver.acceptAlert();\n' +
+        '\n' +
+        '  // dismiss alert\n' +
+        '  //   await driver.dismissAlert();\n' +
+        '\n' +
+        '  //   get alert text\n' +
+        '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+        '\n' +
+        '  //click on OK button\n' +
+        `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+        '  //   assertion\n' +
+        `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+        '}'
+    },
+    identifier: 'Alert and Dialog boxes',
+    scope: ' - Alert and Dialog boxes',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:36:19.735Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51762:0
+2026-05-18T12:36:20.841Z CLI info [testhub:request-queue-handler]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: '11f908dc-a205-4ce0-98c1-158fe7264bba',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: '40df177ac4bcc308ec200114415d2ff1369f5c76',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#4'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18100, 18110 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28241FDH200GKZ',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8200,
+              chromedriverPort: 18080,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#4'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28241FDH200GKZ',
+            chromedriverPorts: [ [ 18100, 18110 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28241FDH200GKZ',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8200,
+            chromedriverPort: 18080,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28241FDH200GKZ',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '11f908dc-a205-4ce0-98c1-158fe7264bba',
+      name: 'Alert and Dialog boxes',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  // access activity\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '  );\n' +
+          '\n' +
+          `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+          '\n' +
+          '  // click on first dialog\n' +
+          `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+          '  //   accept alert\n' +
+          '  await driver.acceptAlert();\n' +
+          '\n' +
+          '  // dismiss alert\n' +
+          '  //   await driver.dismissAlert();\n' +
+          '\n' +
+          '  //   get alert text\n' +
+          '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+          '\n' +
+          '  //click on OK button\n' +
+          `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+          '  //   assertion\n' +
+          `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+          '}'
+      },
+      identifier: 'Alert and Dialog boxes',
+      scope: ' - Alert and Dialog boxes',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:36:19.735Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51762:0
+2026-05-18T12:36:20.842Z CLI info  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:36:31.290Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"11f908dc-a205-4ce0-98c1-158fe7264bba","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":" - Alert and Dialog boxes","test_name":"Alert and Dialog boxes","test_code":"async () => {\n  // access activity\n  await driver.startActivity(\n    \"io.appium.android.apis\",\n    \"io.appium.android.apis.app.AlertDialogSamples\",\n  );\n\n  //   await $('//*[resource-id = \"android:id/text1\"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n\n  // click on first dialog\n  await $('//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]').click();\n  //   accept alert\n  await driver.acceptAlert();\n\n  // dismiss alert\n  //   await driver.dismissAlert();\n\n  //   get alert text\n  //   console.log(\"Alert text: \", await driver.getAlertText());\n\n  //click on OK button\n  //   await $('//*[@resource-id=\"android:id/button1\"]').click();\n  //   assertion\n  await expect($('//*[@resource-id=\"android:id/alertTitle\"]')).not.toExist();\n}","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":" - Alert and Dialog boxes","test_scopes":[],"test_started_at":"2026-05-18T12:36:19.735Z","automate_session_name":" - Alert and Dialog boxes","test_failure":[{"backtrace":["Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found","Error: Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found\n    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:29:3)"]}],"test_failure_reason":"Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:36:31.283Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Can't call click on element with selector \"//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]\" because element wasn't found","test_deferred":true,"logs":[]}
+2026-05-18T12:36:31.291Z CLI info [testhub:request-queue-handler]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: '11f908dc-a205-4ce0-98c1-158fe7264bba',
+    name: 'Alert and Dialog boxes',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '  // access activity\n' +
+        '  await driver.startActivity(\n' +
+        '    "io.appium.android.apis",\n' +
+        '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+        '  );\n' +
+        '\n' +
+        `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+        '\n' +
+        '  // click on first dialog\n' +
+        `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+        '  //   accept alert\n' +
+        '  await driver.acceptAlert();\n' +
+        '\n' +
+        '  // dismiss alert\n' +
+        '  //   await driver.dismissAlert();\n' +
+        '\n' +
+        '  //   get alert text\n' +
+        '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+        '\n' +
+        '  //click on OK button\n' +
+        `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+        '  //   assertion\n' +
+        `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+        '}'
+    },
+    identifier: 'Alert and Dialog boxes',
+    scope: ' - Alert and Dialog boxes',
+    scopes: [],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 11548,
+    started_at: '2026-05-18T12:36:19.735Z',
+    finished_at: '2026-05-18T12:36:31.283Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: `Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found`,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 51762:0
+2026-05-18T12:36:32.856Z CLI info [testhub:request-queue-handler]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: '11f908dc-a205-4ce0-98c1-158fe7264bba',
+      name: 'Alert and Dialog boxes',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '  // access activity\n' +
+          '  await driver.startActivity(\n' +
+          '    "io.appium.android.apis",\n' +
+          '    "io.appium.android.apis.app.AlertDialogSamples",\n' +
+          '  );\n' +
+          '\n' +
+          `  //   await $('//*[resource-id = "android:id/text1"]').click(); //no need of this step bcz above android directly jumps on this screen AlertDialogSamples\n` +
+          '\n' +
+          '  // click on first dialog\n' +
+          `  await $('//*[@resource-id="io.appium.android.apis:id/two_buttons"]').click();\n` +
+          '  //   accept alert\n' +
+          '  await driver.acceptAlert();\n' +
+          '\n' +
+          '  // dismiss alert\n' +
+          '  //   await driver.dismissAlert();\n' +
+          '\n' +
+          '  //   get alert text\n' +
+          '  //   console.log("Alert text: ", await driver.getAlertText());\n' +
+          '\n' +
+          '  //click on OK button\n' +
+          `  //   await $('//*[@resource-id="android:id/button1"]').click();\n` +
+          '  //   assertion\n' +
+          `  await expect($('//*[@resource-id="android:id/alertTitle"]')).not.toExist();\n` +
+          '}'
+      },
+      identifier: 'Alert and Dialog boxes',
+      scope: ' - Alert and Dialog boxes',
+      scopes: [],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 11548,
+      started_at: '2026-05-18T12:36:19.735Z',
+      finished_at: '2026-05-18T12:36:31.283Z',
+      failure: [
+        {
+          backtrace: [
+            `Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found`,
+            `Error: Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found\n` +
+              '    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:29:3)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: `Can't call click on element with selector "//*[@resource-id="io.appium.android.apis:id/two_buttons"]" because element wasn't found`,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 51762:0
+2026-05-18T12:36:32.857Z CLI info  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:36:35.722Z CLI info  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:36:35.726Z CLI info  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:36:36.599Z CLI info [testhub:module]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  stopBuild: zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd request={"finished_at":"2026-05-18T12:36:35.721Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:36:36.601Z CLI info  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:36:37.003Z CLI info [TEST REPORTING AND ANALYTICS:module]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Visit https://automation.browserstack.com/builds/zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:36:37.009Z CLI info [main]  [zeo8g3sdkfdwv3lsvhbxxbcudmu1nnjxzrz6lygd]  [a49724f3-a2ee-40d2-845a-d2263948a1eb]  Received graceful signal termination (SIGTERM), performing cleanup
+2026-05-18T12:39:46.592Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"platformName":"Android","appium:deviceName":"Google Pixel 7","appium:platformVersion":"13.0","appium:automationName":"UiAutomator2","appium:app":"bs://a2e31b479378a86a70c2075a4ddfc1ff6a01792d","projectName":"WDIO Appium Demo","buildName":"android build","sessionName":"first test","debug":true,"networkLogs":true,"appiumVersion":"2.0.1","wdioService":"9.27.0"}],"isNonBstackA11yWDIO":false,"accessibility":null,"testObservability":true,"testContextOptions":{"skipSessionName":false,"skipSessionStatus":false,"sessionNameOmitTestTitle":false,"sessionNamePrependTopLevelSuiteTitle":false,"sessionNameFormat":""},"buildTag":[]}
+2026-05-18T12:39:46.602Z CLI info    Should start debug utility: undefined
+2026-05-18T12:39:46.674Z CLI info [testhub:module]   [bddf7ae2-8233-4174-a80b-c32d7383c297]  Starting testhub from 52158:0
+2026-05-18T12:39:46.675Z CLI info   [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-18T12:39:46.677Z CLI info   [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-18T12:39:47.081Z CLI info   [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-18T12:39:47.082Z CLI info   [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-18T12:39:47.082Z CLI info   [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-18T12:39:48.402Z CLI info [testhub:module]   [bddf7ae2-8233-4174-a80b-c32d7383c297]  startBuild: response=33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl
+2026-05-18T12:39:48.404Z CLI info  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:39:50.176Z CLI info [sdk:service]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Driver initialized as primary driver: platformIndex=0
+2026-05-18T12:40:09.438Z CLI info [testhub:request-queue-handler]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Added the event {
+  event_type: 'CBTSessionCreated',
+  test_run: {
+    uuid: 'dc8af059-4893-4582-bf5b-659948f602f1',
+    integrations: { browserstack: [Object] }
+  }
+} to 52158:0
+2026-05-18T12:40:09.442Z CLI info [testhub:request-queue-handler]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'dc8af059-4893-4582-bf5b-659948f602f1',
+    name: 'Open Two Buttons alert',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '    // wait app to load\n' +
+        '    await driver.pause(3000);\n' +
+        '\n' +
+        '    // Step 1 → Click "App"\n' +
+        `    await $('android=new UiSelector().text("App")').click();\n` +
+        '\n' +
+        '    // Step 2 → Click "Alert Dialogs"\n' +
+        `    await $('android=new UiSelector().text("Alert Dialogs")').click();\n` +
+        '\n' +
+        '    // Step 3 → Click "Two Buttons"\n' +
+        '    await $(\n' +
+        `      '//*[@resource-id="io.appium.android.apis:id/two_buttons"]',\n` +
+        '    ).click();\n' +
+        '\n' +
+        '    // Step 4 → Verify alert is displayed\n' +
+        '    await expect(\n' +
+        `      $('//*[@text="Lorem ipsum dolor sit aie consectetur adipiscing"]'),\n` +
+        '    ).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'Open Two Buttons alert',
+    scope: 'Android Native features Tests - Open Two Buttons alert',
+    scopes: [ 'Android Native features Tests' ],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-18T12:40:09.412Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 52158:0
+2026-05-18T12:40:10.414Z CLI info [testhub:request-queue-handler]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Processing batch event [
+  {
+    event_type: 'CBTSessionCreated',
+    test_run: {
+      uuid: 'dc8af059-4893-4582-bf5b-659948f602f1',
+      integrations: {
+        browserstack: {
+          product: 'automate',
+          session_id: 'c5f2baa7c783c36765caf0a48454a054b9dfc2d1',
+          capabilities: {
+            platform: 'LINUX',
+            webStorageEnabled: false,
+            takesScreenshot: true,
+            javascriptEnabled: true,
+            databaseEnabled: false,
+            networkConnectionEnabled: true,
+            locationContextEnabled: false,
+            warnings: {},
+            desired: {
+              platformName: 'Android',
+              'bstack:options': {
+                hostName: 'RitikaGuleria-MacM2.lan',
+                buildIdentifier: '#5'
+              },
+              'goog:chromeOptions': {},
+              newCommandTimeout: 0,
+              deviceName: 'Google Pixel 7',
+              chromedriverPorts: [ [ 18111, 18121 ] ],
+              chromedriverArgs: [ '--adb-port=5038' ],
+              automationName: 'UiAutomator2',
+              bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+              bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+              skipServerInstallation: true,
+              udid: '28151FDH2003A7',
+              appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+              appActivity: 'com.socialnmobile.colornote.activity.Main',
+              nativeWebScreenshot: true,
+              disableSuppressAccessibilityService: true,
+              systemPort: 8201,
+              chromedriverPort: 18081,
+              chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+              suppressKillServer: true
+            },
+            platformName: 'Android',
+            'bstack:options': {
+              hostName: 'RitikaGuleria-MacM2.lan',
+              buildIdentifier: '#5'
+            },
+            'goog:chromeOptions': {},
+            newCommandTimeout: 0,
+            deviceName: '28151FDH2003A7',
+            chromedriverPorts: [ [ 18111, 18121 ] ],
+            chromedriverArgs: [ '--adb-port=5038' ],
+            automationName: 'UiAutomator2',
+            bundleID: 'com.socialnmobile.dictapps.notepad.color.note',
+            bundleId: 'com.socialnmobile.dictapps.notepad.color.note',
+            skipServerInstallation: true,
+            udid: '28151FDH2003A7',
+            appPackage: 'com.socialnmobile.dictapps.notepad.color.note',
+            appActivity: 'com.socialnmobile.colornote.activity.Main',
+            nativeWebScreenshot: true,
+            disableSuppressAccessibilityService: true,
+            systemPort: 8201,
+            chromedriverPort: 18081,
+            chromedriverExecutable: '/usr/local/.browserstack/deps/chromedriver/v145.0.7632.117/chromedriver',
+            suppressKillServer: true,
+            deviceUDID: '28151FDH2003A7',
+            deviceApiLevel: 33,
+            platformVersion: '13',
+            deviceScreenSize: '1080x2400',
+            deviceScreenDensity: 420,
+            deviceModel: 'Pixel 7',
+            deviceManufacturer: 'Google',
+            pixelRatio: 2.625,
+            statBarHeight: 118,
+            viewportRect: { left: 0, top: 118, width: 1080, height: 2101 }
+          },
+          platform: 'Android',
+          platform_version: '13',
+          browser: undefined,
+          browser_version: undefined
+        }
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'dc8af059-4893-4582-bf5b-659948f602f1',
+      name: 'Open Two Buttons alert',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '    // wait app to load\n' +
+          '    await driver.pause(3000);\n' +
+          '\n' +
+          '    // Step 1 → Click "App"\n' +
+          `    await $('android=new UiSelector().text("App")').click();\n` +
+          '\n' +
+          '    // Step 2 → Click "Alert Dialogs"\n' +
+          `    await $('android=new UiSelector().text("Alert Dialogs")').click();\n` +
+          '\n' +
+          '    // Step 3 → Click "Two Buttons"\n' +
+          '    await $(\n' +
+          `      '//*[@resource-id="io.appium.android.apis:id/two_buttons"]',\n` +
+          '    ).click();\n' +
+          '\n' +
+          '    // Step 4 → Verify alert is displayed\n' +
+          '    await expect(\n' +
+          `      $('//*[@text="Lorem ipsum dolor sit aie consectetur adipiscing"]'),\n` +
+          '    ).toBeDisplayed();\n' +
+          '  }'
+      },
+      identifier: 'Open Two Buttons alert',
+      scope: 'Android Native features Tests - Open Two Buttons alert',
+      scopes: [ 'Android Native features Tests' ],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-18T12:40:09.412Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 52158:0
+2026-05-18T12:40:10.414Z CLI info  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:40:22.613Z CLI warn [TEST REPORTING AND ANALYTICS:webdriverio:mocha]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  TestRunFinished: event={"test_framework_name":"WebdriverIO-mocha","test_framework_version":"9.27.0","test_logs":[],"test_hooks_finished":{},"test_hooks_started":{},"test_uuid":"dc8af059-4893-4582-bf5b-659948f602f1","test_result":"failed","test_hook_last_started":"TestFrameworkState.TEST","test_id":"Android Native features Tests - Open Two Buttons alert","test_name":"Open Two Buttons alert","test_code":"async () => {\n    // wait app to load\n    await driver.pause(3000);\n\n    // Step 1 → Click \"App\"\n    await $('android=new UiSelector().text(\"App\")').click();\n\n    // Step 2 → Click \"Alert Dialogs\"\n    await $('android=new UiSelector().text(\"Alert Dialogs\")').click();\n\n    // Step 3 → Click \"Two Buttons\"\n    await $(\n      '//*[@resource-id=\"io.appium.android.apis:id/two_buttons\"]',\n    ).click();\n\n    // Step 4 → Verify alert is displayed\n    await expect(\n      $('//*[@text=\"Lorem ipsum dolor sit aie consectetur adipiscing\"]'),\n    ).toBeDisplayed();\n  }","test_file_path":"wdio-appium/test/specs/ch2_android-native.spec.js","test_location":"test/specs/ch2_android-native.spec.js","test_scope":"Android Native features Tests - Open Two Buttons alert","test_scopes":["Android Native features Tests"],"test_started_at":"2026-05-18T12:40:09.412Z","automate_session_name":"Android Native features Tests - Open Two Buttons alert","test_failure":[{"backtrace":["Can't call click on element with selector \"android=new UiSelector().text(\"App\")\" because element wasn't found","Error: Can't call click on element with selector \"android=new UiSelector().text(\"App\")\" because element wasn't found\n    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:22:5)"]}],"test_failure_reason":"Can't call click on element with selector \"android=new UiSelector().text(\"App\")\" because element wasn't found","test_failure_type":"UnhandledError","test_ended_at":"2026-05-18T12:40:22.608Z","test_hook_last_finished":"TestFrameworkState.TEST","automate_session_status":"failed","automate_session_reason":"Can't call click on element with selector \"android=new UiSelector().text(\"App\")\" because element wasn't found","test_deferred":true,"logs":[]}
+2026-05-18T12:40:22.614Z CLI info [testhub:request-queue-handler]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'WebdriverIO-mocha',
+    uuid: 'dc8af059-4893-4582-bf5b-659948f602f1',
+    name: 'Open Two Buttons alert',
+    body: {
+      lang: 'ecmascript',
+      code: 'async () => {\n' +
+        '    // wait app to load\n' +
+        '    await driver.pause(3000);\n' +
+        '\n' +
+        '    // Step 1 → Click "App"\n' +
+        `    await $('android=new UiSelector().text("App")').click();\n` +
+        '\n' +
+        '    // Step 2 → Click "Alert Dialogs"\n' +
+        `    await $('android=new UiSelector().text("Alert Dialogs")').click();\n` +
+        '\n' +
+        '    // Step 3 → Click "Two Buttons"\n' +
+        '    await $(\n' +
+        `      '//*[@resource-id="io.appium.android.apis:id/two_buttons"]',\n` +
+        '    ).click();\n' +
+        '\n' +
+        '    // Step 4 → Verify alert is displayed\n' +
+        '    await expect(\n' +
+        `      $('//*[@text="Lorem ipsum dolor sit aie consectetur adipiscing"]'),\n` +
+        '    ).toBeDisplayed();\n' +
+        '  }'
+    },
+    identifier: 'Open Two Buttons alert',
+    scope: 'Android Native features Tests - Open Two Buttons alert',
+    scopes: [ 'Android Native features Tests' ],
+    file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+    location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+    result: 'failed',
+    duration_in_ms: 13196,
+    started_at: '2026-05-18T12:40:09.412Z',
+    finished_at: '2026-05-18T12:40:22.608Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: `Can't call click on element with selector "android=new UiSelector().text("App")" because element wasn't found`,
+    retry_of: null,
+    custom_metadata: undefined,
+    tags: [],
+    customRerunParam: { rerun_name: undefined },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false
+    }
+  },
+  logs: []
+} to 52158:0
+2026-05-18T12:40:24.419Z CLI info [testhub:request-queue-handler]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Processing batch event [
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'WebdriverIO-mocha',
+      uuid: 'dc8af059-4893-4582-bf5b-659948f602f1',
+      name: 'Open Two Buttons alert',
+      body: {
+        lang: 'ecmascript',
+        code: 'async () => {\n' +
+          '    // wait app to load\n' +
+          '    await driver.pause(3000);\n' +
+          '\n' +
+          '    // Step 1 → Click "App"\n' +
+          `    await $('android=new UiSelector().text("App")').click();\n` +
+          '\n' +
+          '    // Step 2 → Click "Alert Dialogs"\n' +
+          `    await $('android=new UiSelector().text("Alert Dialogs")').click();\n` +
+          '\n' +
+          '    // Step 3 → Click "Two Buttons"\n' +
+          '    await $(\n' +
+          `      '//*[@resource-id="io.appium.android.apis:id/two_buttons"]',\n` +
+          '    ).click();\n' +
+          '\n' +
+          '    // Step 4 → Verify alert is displayed\n' +
+          '    await expect(\n' +
+          `      $('//*[@text="Lorem ipsum dolor sit aie consectetur adipiscing"]'),\n` +
+          '    ).toBeDisplayed();\n' +
+          '  }'
+      },
+      identifier: 'Open Two Buttons alert',
+      scope: 'Android Native features Tests - Open Two Buttons alert',
+      scopes: [ 'Android Native features Tests' ],
+      file_name: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      vc_filepath: 'wdio-appium/wdio-appium/test/specs/ch2_android-native.spec.js',
+      location: 'wdio-appium/test/specs/ch2_android-native.spec.js',
+      result: 'failed',
+      duration_in_ms: 13196,
+      started_at: '2026-05-18T12:40:09.412Z',
+      finished_at: '2026-05-18T12:40:22.608Z',
+      failure: [
+        {
+          backtrace: [
+            `Can't call click on element with selector "android=new UiSelector().text("App")" because element wasn't found`,
+            `Error: Can't call click on element with selector "android=new UiSelector().text("App")" because element wasn't found\n` +
+              '    at async Context.<anonymous> (/Users/ritikaguleria/Documents/trainings/wdio-appium/test/specs/ch2_android-native.spec.js:22:5)'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: `Can't call click on element with selector "android=new UiSelector().text("App")" because element wasn't found`,
+      retry_of: null,
+      custom_metadata: undefined,
+      tags: [],
+      customRerunParam: { rerun_name: undefined },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false
+      }
+    },
+    logs: []
+  }
+] to 52158:0
+2026-05-18T12:40:24.420Z CLI info  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-18T12:40:26.630Z CLI info  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-18T12:40:26.635Z CLI info  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-18T12:40:27.481Z CLI info [testhub:module]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  stopBuild: 33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl request={"finished_at":"2026-05-18T12:40:26.629Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-18T12:40:27.482Z CLI info  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-18T12:40:27.859Z CLI info [TEST REPORTING AND ANALYTICS:module]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Visit https://automation.browserstack.com/builds/33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl to view build report, insights, and many more debugging information all at one place!
+2026-05-18T12:40:27.863Z CLI info [main]  [33guhtoojm5svfscmihd7tzsr5xipe9qxxewwrfl]  [bddf7ae2-8233-4174-a80b-c32d7383c297]  Received graceful signal termination (SIGTERM), performing cleanup
