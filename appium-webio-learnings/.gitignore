@@ -6,3 +6,5 @@
 
 test/specs/*
 !test/specs/login.js
+
+node_modules/
