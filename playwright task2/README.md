@@ -17,7 +17,9 @@ This project automates an end-to-end user purchase flow on the SauceDemo e-comme
 9. Verify order confirmation message
 10. Logout
 
-Note: SauceDemo does not provide a product search functionality. Product selection from the inventory page has been used instead.
+> Note: SauceDemo does not provide a product search functionality. Product selection from the inventory page has been used instead.
+
+---
 
 ## Tech Stack
 
@@ -25,6 +27,8 @@ Note: SauceDemo does not provide a product search functionality. Product selecti
 - Node.js
 - JavaScript
 - npm
+
+---
 
 ## Project Features
 
@@ -37,61 +41,98 @@ Note: SauceDemo does not provide a product search functionality. Product selecti
 - Trace collection on failure
 - Cross-browser support configuration (Playwright)
 
+---
+
 ## Installation
 
 Clone the repository:
+
+```bash
 git clone https://github.com/guleria-ritika-tft/Task2-Playwright-Task-User-Purchase-Flow.git
+```
 
 Navigate to the project directory:
+
+```bash
 cd Task2-Playwright-Task-User-Purchase-Flow
+```
 
 Install dependencies:
+
+```bash
 npm install
+```
 
 Install Playwright browsers:
+
+```bash
 npx playwright install
+```
+
+---
 
 ## Running Tests
 
 Run all tests:
+
+```bash
 npx playwright test
+```
 
 Run tests in headed mode:
+
+```bash
 npx playwright test --headed
+```
 
 Run a specific test:
+
+```bash
 npx playwright test tests/example.spec.ts
+```
+
+---
 
 ## View Test Report
 
 Generate and open the Playwright HTML report:
+
+```bash
 npx playwright show-report
+```
+
+---
 
 ## Project Structure
 
+```text
 project-root/
 │
 ├── tests/
-│ └── example.spec.ts
+│   └── example.spec.ts
 │
 ├── page-objects/
-│ ├── loginPage.ts
-│ ├── inventoryPage.ts
-│ ├── cartPage.ts
-│ ├── checkoutPage.ts
-│ └── checkoutCompletePage.ts
+│   ├── loginPage.ts
+│   ├── inventoryPage.ts
+│   ├── cartPage.ts
+│   ├── checkoutPage.ts
+│   └── checkoutCompletePage.ts
 │
 ├── test-data/
-│ └── user.ts
+│   └── user.ts
 │
 ├── playwright.config.js
 ├── package.json
 ├── .gitignore
 └── README.md
+```
+
+---
 
 ## Framework Design
 
 This project follows the Page Object Model (POM) design pattern.
+
 Each page object contains:
 
 - Page locators
@@ -105,6 +146,8 @@ Each page object contains:
 - Easier test scalability
 - Cleaner test scripts
 
+---
+
 ## Reporting and Debugging
 
 The framework is configured to automatically generate:
@@ -113,7 +156,10 @@ The framework is configured to automatically generate:
 - Screenshots on failure
 - Videos on failure
 - Traces on failure
-  These artifacts help in debugging failed test executions efficiently.
+
+These artifacts help in debugging failed test executions efficiently.
+
+---
 
 ## Author
 
